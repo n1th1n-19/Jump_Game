@@ -1,0 +1,19 @@
+[remap]
+
+importer="mp3"
+type="AudioStreamMP3"
+uid="uid://vmoivwkurgt3"
+path="res://.godot/imported/abhi-maza-aayega-na-bhidu-audio-meme-download (mp3cut.net).mp3-1a75feed7bb09b9055a91aefaaee83b1.mp3str"
+
+[deps]
+
+source_file="res://assets/sound/abhi-maza-aayega-na-bhidu-audio-meme-download (mp3cut.net).mp3"
+dest_files=["res://.godot/imported/abhi-maza-aayega-na-bhidu-audio-meme-download (mp3cut.net).mp3-1a75feed7bb09b9055a91aefaaee83b1.mp3str"]
+
+[params]
+
+loop=false
+loop_offset=0
+bpm=0
+beat_count=0
+bar_beats=4

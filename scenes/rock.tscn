@@ -1,0 +1,15 @@
+[gd_scene load_steps=2 format=3 uid="uid://c75txhf0ka1o"]
+
+[ext_resource type="Texture2D" uid="uid://dw71t5tqejkru" path="res://assets/box_1_1.png" id="1_1di36"]
+
+[node name="rock" type="Area2D"]
+
+[node name="Sprite2D" type="Sprite2D" parent="."]
+texture_filter = 1
+scale = Vector2(8, 8)
+texture = ExtResource("1_1di36")
+centered = false
+
+[node name="CollisionPolygon2D" type="CollisionPolygon2D" parent="."]
+scale = Vector2(8, 8)
+polygon = PackedVector2Array(2, 2, 2, 8, 3, 8, 3, 11, 2, 11, 2, 14, 14, 14, 14, 11, 13, 11, 13, 8, 14, 8, 14, 2)
